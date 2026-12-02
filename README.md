@@ -1,13 +1,13 @@
 # Universal Football xG & Interactive Tactical Pitch Analyzer
 
 ## Overview
-An end-to-end football match analytics and Expected Goals (xG) telemetry tool built on **StatsBomb Open Data**, **Pandas**, **Matplotlib**, and **Plotly**. Selecting any match across global competitions (FIFA World Cup, UEFA Champions League, La Liga, etc.) generates automated passing/xG metrics, a static shot quality map, and an interactive green pitch dashboard with hover-activated player spatial heatmaps.
+An end-to-end football match analytics and Expected Goals (xG) telemetry dashboard built on **StatsBomb Open Data**, **Pandas**, **Matplotlib**, and **Plotly**. Selecting any match across global competitions (FIFA World Cup, UEFA Champions League, La Liga, etc.) generates automated passing/xG metrics, a static shot quality map, and an interactive browser-based green pitch dashboard with dynamic player heatmaps and full squad telemetry.
 
 ## Key Features
 - **Multi-Competition Match Explorer:** Interactive CLI workflow querying live StatsBomb Open Data across competitions, seasons, and matches.
 - **Expected Goals (xG) & Progressive Passing Telemetry:** Computes open-play progressive passes ($\ge 15\text{m}$ forward gain), shot volume, total xG, and xG/shot efficiency exported to CSV (`match_<id>_summary.csv`).
-- **2D Tactical Shot & Goal Map:** Generates publication-style pitch plots (`match_<id>_shot_map.png`) scaling shot markers by StatsBomb xG and distinguishing goals from saved/missed attempts.
-- **Interactive Green Pitch & Hover Player Heatmaps:** Launches a browser-based Plotly tactical pitch (`match_<id>_interactive_pitch.html`) plotting every player at their average match position—hovering or tapping any player dynamically overlays their 2D spatial heatmap and match statistics (`Touches`, `Passes`, `Progressive Passes`, `Shots`, `Goals`, `xG`).
+- **Interactive Green Pitch & Hover/Click Player Heatmaps:** Plots the Starting XI at their average match positions with jersey numbers, player names, and gold/orange goalkeeper badges—hovering over any badge or clicking any row in the Starting XI or Substitutes tables dynamically overlays that player's 2D spatial heatmap on the pitch.
+- **Complete Match & Squad Telemetry:** Extracts stadium/venue details, match officials, team managers, goalkeeper saves, and substitution logs (`minute` and replaced player) with per-player touches, progressive passes, shots, goals, and xG.
 
 ## How to Run
 ```bash
